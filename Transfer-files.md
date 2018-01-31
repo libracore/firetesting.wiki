@@ -29,7 +29,7 @@ Transfer files are used to exchange data between labs, e.g. for ring trials.
 
 | Row | Column 1	| Column 2 (Example) |
 |-----|-----------------|--------------------|
-|1	|General	|
+|1	|General information	|
 |2	|	|
 |3	|Test	|
 |4	|Standard used	|EN 50399 / EN 50399-B1|
